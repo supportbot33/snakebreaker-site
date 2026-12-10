@@ -14,94 +14,102 @@
   a{color:#8a4b08}
   ul{padding-left:22px}
   footer{margin-top:48px;padding-top:16px;border-top:1px solid #e3d4bc;color:#6b5a48;font-size:.9rem}
+  h3{font-size:1.05rem;margin:20px 0 6px;color:#5a3a12}
+  :target{background:#fff1cf}
 </style>
 </head>
 <body>
 <main>
 <h1>Privacy Policy — SnakeBreaker</h1>
-
-<p class="meta"><strong>Effective date:</strong> December 8, 2026<br>
-<strong>Developer:</strong> CYBERMIND AI LLC<br>
-<strong>Contact:</strong> <a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a></p>
-
+<p class="meta"><strong>Effective date:</strong> December 10, 2026<br><strong>Developer:</strong> CYBERMIND AI LLC<br><strong>Contact:</strong> <a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a></p>
 <p>This policy explains how CYBERMIND AI LLC ("we") handles information in the SnakeBreaker mobile game ("the App"), version 1.21 and later.</p>
-
 <h2>1. Information we collect</h2>
-<p>We do not ask for your real name, email, contacts, photos or precise location. You don't need to sign up. When you open the App, it creates an anonymous online player ID for you so your progress is backed up and you can appear on the weekly online ranks (section 1a).</p>
+<p>We do not ask for your real name, contacts, photos or precise location. You don't need to sign up, and you don't need an email address to play. When you open the App, it creates an anonymous online player ID for you so your progress is backed up and you can appear on the weekly online ranks (section 1a). If you choose, you can link a Google account to keep your progress on a new phone (section 1b).</p>
 <ul>
 <li><strong>Game data on your device:</strong> progress, settings, coins, gems, tokens and items. A copy of your game progress is also kept online (section 1a). Data on your device is removed when you uninstall the App.</li>
 <li><strong>Purchases:</strong> made through Google Play Billing. Google processes payment; the App receives only a purchase token and product ID to deliver items and restore purchases. When you buy something, the name of the item is also sent to our servers so it can be added to your cloud save (section 1a). We never see your card details. See Google's Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 <li><strong>Advertising (Google AdMob):</strong> the App offers optional rewarded video ads provided by Google AdMob (Google Mobile Ads SDK), with consent handled by Google's User Messaging Platform (UMP). When ads are requested, Google may collect and use:
-  <ul>
+<ul>
 <li>your device's <strong>advertising ID</strong> (and app set ID);</li>
 <li>your <strong>IP address</strong>, which Google may use to estimate your <strong>approximate location</strong>;</li>
 <li><strong>device and app information</strong> (e.g. device model, operating system, app version);</li>
 <li><strong>ad interaction information</strong> (e.g. ads shown, taps, video views, app launches);</li>
 <li><strong>diagnostic information</strong> (e.g. SDK performance, crash logs, app launch time).</li>
-  </ul>
-  Google uses this data to serve, personalize (where you have consented) and measure ads, for analytics, and to prevent fraud. Google handles this data under its own policies: <strong>How Google uses information from sites or apps that use our services:</strong> <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <strong>Google advertising:</strong> <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
+</ul></li>
+</ul>
+<p>Google uses this data to serve, personalize (where you have consented) and measure ads, for analytics, and to prevent fraud. Google handles this data under its own policies: <strong>How Google uses information from sites or apps that use our services:</strong> <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <strong>Google advertising:</strong> <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
+<ul>
 <li><strong>Analytics &amp; crash reporting:</strong> we do not use any analytics or crash-reporting SDK of our own.</li>
 </ul>
-
-<h2>1a. Online features (cloud save, weekly ranks, player names)</h2>
+<h2>1a. Online features (cloud save, weekly ranks, player names, countries)</h2>
 <p>We use <strong>Google Firebase / Google Cloud</strong> (servers in the United States) to run these features. We store:</p>
 <ul>
-<li><strong>Player ID:</strong> a random ID created by Firebase Authentication. It is not linked to your name, email or device.</li>
+<li><strong>Player ID:</strong> a random ID created by Firebase Authentication. It is not linked to your name or device.</li>
 <li><strong>Player name:</strong> a random name we assign (for example "Coilbane48213"), or a name you choose. <strong>Your player name is shown to other players on the online ranks.</strong> Don't use your real name.</li>
 <li><strong>Scores:</strong> your best weekly Endless score, the wave you reached, and the weapons and weapon levels you used. <strong>These are shown publicly next to your player name.</strong></li>
-<li><strong>Cloud save:</strong> your game progress and in-game balances and items, so they can be checked and restored. When you buy something, we receive the name of the item so it can be added to your cloud save. We don't receive your payment details.</li>
+<li><strong>Country:</strong> a two-letter country code (not your location). It is set from your phone's language and region settings, and you can change it or choose "No country" on the Ranks screen. <strong>Your country flag is shown to other players next to your name, and your score counts toward that country's weekly total.</strong></li>
+<li><strong>Cloud save:</strong> your game progress, in-game balances and items, and choices such as your profile picture (picked from the game's own art; no photos are uploaded), so they can be checked and restored. When you buy something, we receive the name of the item so it can be added to your cloud save. We don't receive your payment details.</li>
 <li><strong>Safety data:</strong> names you report or block, reports about your name, and simple counters we use to stop cheating (for example how many runs you played today).</li>
 <li><strong>Server logs:</strong> Google's servers record technical data such as your IP address when the App contacts them. These logs are kept by Google for about 30 days and are used for security and to fix problems.</li>
 </ul>
 <p>Online features start automatically when you open the App. The only way to opt out is to delete your online data (section 5), which also turns online features off.</p>
-
+<h2>1b. Link a Google account (optional)</h2>
+<p>In Settings you can tap "Link Google account" (or "Sign in with Google" on the first-run name screen) so a reinstall or a new phone gets your save back. This is optional. If you do it, Google's sign-in gives Firebase Authentication your Google account's identifier and email address. They are kept only in Firebase Authentication (our sign-in service); they are not stored in our game database. The App shows the email on your phone in Settings ("Linked: …"). We do not use it for advertising and we do not send you email with it. If that Google account already has its own save, you choose which one to keep and the other is removed. Deleting your online data (section 5) also removes the link.</p>
+<a id="invite-friends"></a>
+<h2>1c. Invite friends</h2>
+<p><strong>Invite friends.</strong> If you share your invite link, the link contains a random invite code. When a friend installs SnakeBreaker from that link, Google Play passes the code to the game on its first launch (the Google Play Install Referrer). To prevent fraud, the game then asks Google Play for an integrity check (Play Integrity API), which tells us whether the app was installed from Google Play and runs on a genuine device, and it records a one-way scrambled version of an app-specific device ID. When the friend clears stage 1-3 within 7 days of installing, the person who invited them gets in-game rewards. We store the invite code, which account invited which account, the integrity result, the scrambled device ID and whether stage 1-3 was cleared. This data is used only to give and limit invite rewards and to stop abuse. It is not sold, not used for advertising and not shared with anyone except our service providers (Google Firebase / Google Cloud, which host the game's servers, and Google Play, which provides the install referrer and integrity check). Invite records are kept for up to 180 days and are deleted sooner if you use "Delete my online data" in Settings. Rewards are in-game only and have no cash value.</p>
+<p>Sharing uses your phone's own share menu: you choose the app and the person. The game never reads your contacts or messages.</p>
 <h2>2. Ads, consent and your choices</h2>
 <ul>
 <li>Rewarded ads are optional. There is one rewarded option, on the Result screen after a run: watch an ad to double that run's coins. Ads need an internet connection.</li>
 <li>If you buy Remove Ads (lifetime or monthly), you receive the double-coins bonus without watching an ad.</li>
 <li><strong>Consent (EEA, UK and other regions where required):</strong> before ads are requested, the App uses Google's User Messaging Platform (UMP) to show a consent form where required. You can change your choice later with the "Ad privacy choices" button on the Remove Ads screen in the App's Shop (shown where required), or with "Privacy options" in the App's Settings (gear on the Home screen, shown where required). Settings also has a "Privacy policy" link. You can also reset or delete your advertising ID, or opt out of ads personalization, in Android Settings &gt; Google &gt; All services &gt; Ads (the exact menu name varies by Android version).</li>
 </ul>
-
 <h2>3. How we use information</h2>
-<p>To run the App, deliver and restore purchases, back up your progress online, run the weekly online ranks and enforce player-name rules, prevent cheating, fraud and abuse, show optional rewarded ads (and grant their bonuses without ads when purchased), and comply with the law. We do not sell personal information.</p>
-
+<p>To run the App, deliver and restore purchases, back up your progress online, keep your save when you link a Google account, run the weekly online ranks and country totals and enforce player-name rules, give and limit invite rewards, prevent cheating, fraud and abuse, show optional rewarded ads (and grant their bonuses without ads when purchased), and comply with the law. We do not sell personal information.</p>
 <h2>4. Sharing</h2>
-<p><strong>Other players</strong> can see your player name, weekly score, wave and weapons on the online ranks.</p>
-<p><strong>Service providers:</strong> Google Firebase / Google Cloud stores and processes online data for us (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>). Google collects and processes advertising data through AdMob as described above, and processes purchases through Google Play, under Google's policies (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). We do not sell your data. We may disclose information when required by law.</p>
-
-<h2 id="data-deletion">5. Retention &amp; deletion</h2>
-<p><strong>On your device:</strong> removed when you uninstall the App. Uninstalling does not delete your online data.</p>
-<p><strong>Online:</strong></p>
+<p><strong>Other players</strong> can see your player name, country flag, weekly score, wave and weapons on the online ranks.<br>
+<strong>Service providers:</strong> Google Firebase / Google Cloud stores and processes online data for us (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>). Google Play provides the install referrer and the integrity check, and processes purchases. Google collects and processes advertising data through AdMob as described above, under Google's policies (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). We do not sell your data. We may disclose information when required by law.</p>
+<h2>5. Retention &amp; deletion</h2>
+<p><strong>On your device:</strong> removed when you uninstall the App. Uninstalling does not delete your online data.<br>
+<strong>Online:</strong></p>
 <ul>
-<li>Player ID, player name and cloud save: kept until you delete them.</li>
+<li>Player ID, player name, country and cloud save: kept until you delete them.</li>
 <li>Weekly ranks entries: deleted automatically 8 weeks after their week ends.</li>
 <li>Run records used to check scores: deleted automatically after 30 days.</li>
+<li>Invite records (invite claims and the scrambled device ID): kept for up to 180 days; your invite code and counts are kept until you delete your online data.</li>
 <li>Server logs: about 30 days (Google).</li>
 </ul>
-<p><strong>Delete your online data:</strong></p>
+<a id="delete-account"></a>
+<a id="data-deletion"></a>
+<h3>Delete your online data and account</h3>
 <ul>
-<li><strong>In the App:</strong> Settings (gear on the Home screen) → <strong>DELETE MY ONLINE DATA</strong> → tap again to confirm. This deletes your player ID, player name, cloud save, scores, reports and blocks at once. Progress on your phone is kept.</li>
+<li><strong>In the App:</strong> Settings (gear on the Home screen) → <strong>DELETE MY ONLINE DATA</strong> → tap again to confirm. This deletes your player ID and sign-in account (including a linked Google account), player name, country, cloud save, scores, reports and blocks, and your invite records, at once. Progress on your phone is kept.</li>
 <li><strong>Without the App:</strong> go to <a href="https://supportbot33.github.io/snakebreaker-site/delete-account/">https://supportbot33.github.io/snakebreaker-site/delete-account/</a> or email <a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a> with the subject "Account deletion" and your player name (shown on the Ranks screen). Before we delete anything from an email request, we ask for proof that the account is yours. We complete requests within 30 days.</li>
 </ul>
 <p>Deleting online data does not cancel a Google Play subscription; cancel that in the Play Store. Google may keep deleted sign-in data in backups for up to 180 days before it is removed. Advertising data collected by Google is retained according to Google's policies. For other questions about data associated with your use of the App, email <a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a> with the subject "Data deletion".</p>
-
 <h2>5a. Player names and reporting</h2>
 <p>Player names are 3–16 letters, numbers or underscores, and must be unique (capital letters and look-alike characters such as 0/o count as the same). Names must not be offensive, hateful, sexual, harassing, impersonate anyone (including us), or contain personal information. An automatic filter checks every name. On the Ranks screen, tap a player to <strong>REPORT NAME</strong> or <strong>BLOCK</strong> them. Names reported by several players are hidden and replaced with a random name, and we may remove names that break these rules. You can change your name once every 7 days.</p>
-
 <h2>6. Children</h2>
 <p>The App is intended for players aged 13 and older. It is not directed to children under 13, and we do not knowingly collect personal information from them. Online features use a game name, not a real name. If you believe a child provided data, contact us and we will delete it.</p>
-
 <h2>7. Your rights</h2>
 <p>Depending on where you live (GDPR, UK GDPR, CCPA/CPRA, etc.), you may have the right to access, correct, delete, or object to processing, and to withdraw consent. You can delete your online data yourself in the App (section 5). Contact <a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a>; we respond within 30 days.</p>
-
 <h2>8. Security</h2>
 <p>Data sent between the App and our servers (Google Firebase / Google Cloud) and by Google services is transmitted over encrypted connections (TLS/HTTPS). No method is 100% secure.</p>
-
 <h2>9. Changes</h2>
 <p>We will post updates here and change the effective date.</p>
-
-<h2>10. Contact</h2>
-<p>CYBERMIND AI LLC<br><a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a><br><a href="https://supportbot33.github.io/snakebreaker-site/">https://supportbot33.github.io/snakebreaker-site/</a></p>
+<a id="terms"></a>
+<h2>10. Terms of use</h2>
+<p>These terms apply to SnakeBreaker: Serpent Defense ("the game"), provided by CYBERMIND AI LLC ("we"). By playing, you agree to them and to this Privacy Policy. You must be 13 or older.</p>
+<ul>
+<li><strong>Your account.</strong> The game creates an anonymous online player account so your progress is backed up and you can appear on the weekly ranks. You can link a Google account (section 1b) and you can delete your online data at any time (section 5).</li>
+<li><strong>Player names and conduct.</strong> Your player name, country flag and weekly score are shown to other players. Names must follow the name rules in section 5a. Do not cheat or tamper with scores, invites or purchases. Invite rewards are for real friends who install the game; self-invites and fake installs are refused. You can report or block names on the Ranks screen. We may hide or remove names, scores or online data that break these rules, or reset an account that is used to cheat.</li>
+<li><strong>Purchases and ads.</strong> In-app purchases and subscriptions are sold by Google Play under Google Play's terms and refund policies. Gems, coins, tokens, bombs, Firestorm charges and other in-game items have no cash value and cannot be transferred. Rewarded ads are optional. Remove Ads removes the need to watch ads for bonuses; the monthly option renews until cancelled in Google Play.</li>
+<li><strong>Rewards.</strong> Invite rewards and any weekly rewards are virtual in-game items with no cash value. We may change or end them.</li>
+<li><strong>Changes, availability and disclaimer.</strong> We may update the game or these terms; continued play means you accept the changes. The game is provided "as is" without warranties, to the extent allowed by law. Our liability is limited to the extent allowed by law. Nothing here limits consumer rights that cannot be limited where you live.</li>
+</ul>
+<h2>11. Contact</h2>
+<p>CYBERMIND AI LLC · <a href="mailto:support@cybermindai33.com">support@cybermindai33.com</a> · <a href="https://supportbot33.github.io/snakebreaker-site/">https://supportbot33.github.io/snakebreaker-site/</a></p>
 
 <footer><a href="../support/">SnakeBreaker support</a> · <a href="../delete-account/">Delete your online data</a> · &copy; 2026 CYBERMIND AI LLC</footer>
 </main>
